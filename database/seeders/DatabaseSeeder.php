@@ -1,0 +1,27 @@
+<?php
+
+namespace Database\Seeders;
+
+use Illuminate\Database\Seeder;
+
+class DatabaseSeeder extends Seeder
+{
+    /**
+     * Seed the application's database.
+     *
+     * @return void
+     */
+    public function run()
+    {
+        // \App\Models\User::factory(10)->create();
+        $this->call(SuperUsers::class);
+        $this->call(DataWebsiteSeeder::class);
+        $this->call(PeriodeSeeder::class);
+        $this->call(SettingsPendapatanSeeder::class);
+        $this->call(CreateHypeIDSeeder::class);
+        $this->call(CreateAssetIDSeeder::class);
+
+        
+        
+    }
+}

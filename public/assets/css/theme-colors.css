@@ -1,0 +1,296 @@
+:root {
+    --primary-color: #8D0880;
+    --secondary-color: #EF9A50;
+    --text-color: #FFFFFF;
+}
+
+/* Apply theme colors to various elements */
+.nav-link.active, 
+.card-header, 
+.btn-primary,
+.btn-info,
+.page-item.active .page-link {
+    background-color: var(--primary-color) !important;
+    border: 1px solid var(--primary-color) !important;
+    color: var(--text-color) !important;
+}
+
+/* Button hover, focus and active states */
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:active,
+.btn-primary.active,
+.btn-info:hover,
+.btn-info:focus,
+.btn-info:active,
+.btn-info.active {
+    background-color: var(--secondary-color) !important;
+    border-color: var(--secondary-color) !important;
+    color: var(--text-color) !important;
+    box-shadow: 0 0 0 0.2rem rgba(var(--primary-color-rgb, 141, 8, 128), 0.25) !important;
+}
+
+/* Links and text elements */
+a, a:focus, 
+.nav-pills .nav-link:not(.active):hover,
+.text-primary {
+    color: var(--primary-color) !important;
+}
+
+a:hover {
+    color: var(--secondary-color) !important;
+    text-decoration: none;
+}
+
+/* Border colors */
+.border-primary,
+.form-control:focus,
+.custom-select:focus {
+    border-color: var(--primary-color) !important;
+    box-shadow: 0 0 0 0.2rem rgba(var(--primary-color-rgb, 141, 8, 128), 0.25) !important;
+}
+
+/* Form controls hover states */
+.form-control:hover,
+.custom-select:hover {
+    border-color: var(--secondary-color) !important;
+}
+
+/* Input groups */
+.input-group-text {
+    background-color: var(--primary-color) !important;
+    color: var(--text-color) !important;
+    border-color: var(--primary-color) !important;
+}
+
+/* Background colors */
+.bg-primary {
+    background-color: var(--primary-color) !important;
+}
+
+.bg-secondary {
+    background-color: var(--secondary-color) !important;
+}
+
+/* Progress bars */
+.progress-bar {
+    background-color: var(--primary-color);
+}
+
+/* Custom checkboxes and radios */
+.custom-control-input:checked ~ .custom-control-label::before {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+/* Dropdown menus */
+.dropdown-item.active, 
+.dropdown-item:active {
+    background-color: var(--primary-color) !important;
+    color: var(--text-color) !important;
+}
+
+.dropdown-item:hover,
+.dropdown-item:focus {
+    background-color: var(--secondary-color) !important;
+    color: var(--text-color) !important;
+}
+
+/* Pagination */
+.page-link {
+    color: var(--primary-color) !important;
+    border-color: #dee2e6;
+}
+
+.page-link:hover {
+    background-color: var(--secondary-color) !important;
+    border-color: var(--secondary-color) !important;
+    color: var(--text-color) !important;
+}
+
+.page-link:focus {
+    box-shadow: 0 0 0 0.2rem rgba(var(--primary-color-rgb, 141, 8, 128), 0.25) !important;
+}
+
+/* Theme selector styling */
+.theme-selector {
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    display: inline-block;
+    margin: 0 5px;
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: all 0.2s ease;
+}
+
+.theme-selector.active {
+    border: 2px solid #fff;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
+}
+
+.theme-selector:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.7);
+}
+
+/* Theme colors for specific selectors */
+.theme-default { background-color: #212529; }
+.theme-dark { background-color: #1e293b; }
+.theme-blue { background-color: #0D6EFD; }
+.theme-green { background-color: #198754; }
+.theme-red { background-color: #DC3545; }
+
+/* Sidebar styling */
+.main-sidebar {
+    background-color: #1e293b !important;
+}
+
+/* Active menu items */
+.sidebar-dark-primary .nav-sidebar > .nav-item > .nav-link.active,
+.sidebar-light-primary .nav-sidebar > .nav-item > .nav-link.active {
+    background-color: var(--primary-color) !important;
+    color: var(--text-color) !important;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.24);
+}
+
+/* Hover state for menu items */
+.sidebar-dark-primary .nav-sidebar > .nav-item > .nav-link:hover,
+.sidebar-light-primary .nav-sidebar > .nav-item > .nav-link:hover {
+    background-color: var(--secondary-color) !important;
+    color: var(--text-color) !important;
+    transition: all 0.3s ease;
+}
+
+/* Focus state for menu items */
+.sidebar-dark-primary .nav-sidebar > .nav-item > .nav-link:focus,
+.sidebar-light-primary .nav-sidebar > .nav-item > .nav-link:focus {
+    background-color: rgba(var(--primary-color-rgb, 141, 8, 128), 0.7) !important;
+    color: var(--text-color) !important;
+    outline: none;
+}
+
+/* Submenu (treeview) styling */
+.nav-treeview > .nav-item > .nav-link.active,
+.nav-treeview > .nav-item > .nav-link.active:hover {
+    background-color: rgba(255, 255, 255, 0.1) !important;
+    color: var(--text-color) !important;
+    border-left: 3px solid var(--primary-color);
+}
+
+.nav-treeview > .nav-item > .nav-link:hover {
+    background-color: var(--secondary-color) !important;
+    color: var(--text-color) !important;
+}
+
+/* General sidebar links */
+.sidebar a {
+    color: #fff !important;
+}
+
+.sidebar a:hover {
+    color: rgba(255, 255, 255, 0.9) !important;
+}
+
+/* Borders */
+.brand-link {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+.user-panel {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+/* Badges */
+.badge-primary {
+    background-color: var(--primary-color);
+}
+
+/* Alerts */
+.alert-primary {
+    background-color: rgba(var(--primary-color-rgb, 141, 8, 128), 0.2);
+    border-color: var(--primary-color);
+    color: var(--primary-color);
+}
+
+/* Tables */
+.table-primary, 
+.table-primary > th, 
+.table-primary > td {
+    background-color: rgba(var(--primary-color-rgb, 141, 8, 128), 0.1);
+}
+
+/* List groups */
+.list-group-item.active {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+/* SweetAlert customization */
+.swal2-confirm {
+    background-color: var(--primary-color) !important;
+    border-color: var(--primary-color) !important;
+}
+
+/* Theme switcher */
+.theme-switcher {
+    position: fixed;
+    right: 20px;
+    top: 70px;
+    z-index: 1000;
+    background-color: #fff;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    padding: 10px;
+    display: none;
+}
+
+.theme-switcher-toggle {
+    position: fixed;
+    right: 20px;
+    top: 20px;
+    z-index: 1001;
+    background-color: var(--primary-color);
+    color: #fff;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    text-align: center;
+    line-height: 40px;
+    cursor: pointer;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+.theme-color {
+    width: 30px;
+    height: 30px;
+    margin: 5px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: inline-block;
+    border: 2px solid transparent;
+}
+
+.theme-color.active {
+    border: 2px solid #000;
+}
+
+.theme-color[data-theme="default"] {
+    background-color: #8D0880;
+}
+
+.theme-color[data-theme="dark"] {
+    background-color: #212529;
+}
+
+.theme-color[data-theme="blue"] {
+    background-color: #0D6EFD;
+}
+
+.theme-color[data-theme="green"] {
+    background-color: #198754;
+}
+
+.theme-color[data-theme="red"] {
+    background-color: #DC3545;
+}
